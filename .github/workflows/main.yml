@@ -1,0 +1,59 @@
+name: Build BEKAUZ VISUAL (Fabric 1.21.4)
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Set up Gradle 8.12.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.12.1'
+
+      - name: Build Fabric Mod JAR
+        run: |
+          if [ -f "build.gradle" ]; then
+            MOD_DIR="."
+          elif [ -f "fabric-mod/build.gradle" ]; then
+            MOD_DIR="fabric-mod"
+          elif [ -f "bekauz-visual-fabric-1.21.4/build.gradle" ]; then
+            MOD_DIR="bekauz-visual-fabric-1.21.4"
+          else
+            echo "build.gradle topilmadi!"
+            exit 1
+          fi
+          cd "$MOD_DIR"
+          if [ -f "gradlew" ]; then
+            chmod +x gradlew
+            ./gradlew build --no-daemon
+          else
+            gradle build --no-daemon
+          fi
+
+      - name: Upload Mod JAR Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: bekauz-visual-1.21.4-jar
+          path: |
+            **/build/libs/*.jar
+            !**/*-sources.jar
+            !**/*-dev.jar
