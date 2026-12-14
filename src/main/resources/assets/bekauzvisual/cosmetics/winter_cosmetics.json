@@ -1,0 +1,128 @@
+{
+  "atlasTexture": "bekauzvisual:textures/cosmetics/winter_atlas.png",
+  "atlasWidth": 1633,
+  "atlasHeight": 1997,
+  "items": [
+    {
+      "id": "hat_santa",
+      "name": "Qorbobo Shapkasi",
+      "category": "HATS",
+      "u": 620,
+      "v": 40,
+      "width": 400,
+      "height": 520,
+      "offsetY": 0.48,
+      "scale": 0.62
+    },
+    {
+      "id": "hat_snowman",
+      "name": "Qorbola Shlyapasi",
+      "category": "HATS",
+      "u": 1080,
+      "v": 40,
+      "width": 450,
+      "height": 520,
+      "offsetY": 0.50,
+      "scale": 0.62
+    },
+    {
+      "id": "hat_reindeer",
+      "name": "Shimol Bug'usi Shoxlari",
+      "category": "HATS",
+      "u": 560,
+      "v": 610,
+      "width": 530,
+      "height": 560,
+      "offsetY": 0.52,
+      "scale": 0.68
+    },
+    {
+      "id": "hat_polar_beanie",
+      "name": "Oq Ayiq Shapka",
+      "category": "HATS",
+      "u": 1100,
+      "v": 620,
+      "width": 430,
+      "height": 550,
+      "offsetY": 0.48,
+      "scale": 0.62
+    },
+    {
+      "id": "hat_tree",
+      "name": "Archa Shapkasi",
+      "category": "HATS",
+      "u": 610,
+      "v": 1200,
+      "width": 440,
+      "height": 420,
+      "offsetY": 0.50,
+      "scale": 0.60
+    },
+    {
+      "id": "glasses_frost_visor",
+      "name": "Muzli Ko'zoynak",
+      "category": "GLASSES",
+      "u": 130,
+      "v": 610,
+      "width": 390,
+      "height": 560,
+      "offsetY": 0.14,
+      "scale": 0.46
+    },
+    {
+      "id": "glasses_aurora_shades",
+      "name": "Aurora Ko'zoynak",
+      "category": "GLASSES",
+      "u": 80,
+      "v": 1240,
+      "width": 460,
+      "height": 380,
+      "offsetY": 0.14,
+      "scale": 0.46
+    },
+    {
+      "id": "shoulder_scarf",
+      "name": "Qishki Sharf",
+      "category": "SHOULDER",
+      "u": 1090,
+      "v": 1280,
+      "width": 460,
+      "height": 340,
+      "offsetY": 0.05,
+      "scale": 0.56
+    },
+    {
+      "id": "shoulder_gift_bag",
+      "name": "Bayram Xaltasi",
+      "category": "SHOULDER",
+      "u": 110,
+      "v": 30,
+      "width": 450,
+      "height": 520,
+      "offsetY": 0.18,
+      "scale": 0.48
+    },
+    {
+      "id": "trail_aurora_ribbon",
+      "name": "Bayram Hassasi Iz",
+      "category": "TRAILS",
+      "u": 480,
+      "v": 1580,
+      "width": 260,
+      "height": 360,
+      "offsetY": 0.0,
+      "scale": 0.45
+    },
+    {
+      "id": "particles_snowflakes",
+      "name": "Qor Uchqunlari",
+      "category": "SNOW_PARTICLES",
+      "u": 90,
+      "v": 1680,
+      "width": 260,
+      "height": 260,
+      "offsetY": 0.0,
+      "scale": 0.45
+    }
+  ]
+}

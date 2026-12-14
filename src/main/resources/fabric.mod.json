@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "bekauzvisual",
+  "version": "${version}",
+  "name": "BEKAUZ VISUAL",
+  "description": "Minecraft Fabric 1.21.4 uchun qishki client-side visual mod: muzli GUI, 2D kosmetika, yuqori hotbar, tezkor PvP slotlari va qishki nishon.",
+  "authors": [
+    "BEKAUZ"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bekauzvisual/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "uz.bekauz.visual.BekauzVisualClient"
+    ]
+  },
+  "mixins": [
+    "bekauzvisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
